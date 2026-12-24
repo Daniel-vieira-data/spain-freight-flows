@@ -1,0 +1,60 @@
+province_code,province,region
+ES111,A Coruña,Galicia
+ES112,Lugo,Galicia
+ES113,Ourense,Galicia
+ES114,Pontevedra,Galicia
+ES120,Asturias,Asturias
+ES130,Cantabria,Cantabria
+ES211,Álava,País Vasco
+ES212,Gipuzkoa,País Vasco
+ES213,Bizkaia,País Vasco
+ES220,Navarra,Navarra
+ES230,La Rioja,La Rioja
+ES241,Huesca,Aragón
+ES242,Teruel,Aragón
+ES243,Zaragoza,Aragón
+ES300,Madrid,Comunidad de Madrid
+ES411,Ávila,Castilla y León
+ES412,Burgos,Castilla y León
+ES413,León,Castilla y León
+ES414,Palencia,Castilla y León
+ES415,Salamanca,Castilla y León
+ES416,Segovia,Castilla y León
+ES417,Soria,Castilla y León
+ES418,Valladolid,Castilla y León
+ES419,Zamora,Castilla y León
+ES421,Albacete,Castilla-La Mancha
+ES422,Ciudad Real,Castilla-La Mancha
+ES423,Cuenca,Castilla-La Mancha
+ES424,Guadalajara,Castilla-La Mancha
+ES425,Toledo,Castilla-La Mancha
+ES431,Badajoz,Extremadura
+ES432,Cáceres,Extremadura
+ES511,Barcelona,Cataluña
+ES512,Girona,Cataluña
+ES513,Lleida,Cataluña
+ES514,Tarragona,Cataluña
+ES521,Alicante,Comunitat Valenciana
+ES522,Castellón,Comunitat Valenciana
+ES523,Valencia,Comunitat Valenciana
+ES531,Ibiza and Formentera,Illes Balears
+ES532,Mallorca,Illes Balears
+ES533,Menorca,Illes Balears
+ES611,Almería,Andalucía
+ES612,Cádiz,Andalucía
+ES613,Córdoba,Andalucía
+ES614,Granada,Andalucía
+ES615,Huelva,Andalucía
+ES616,Jaén,Andalucía
+ES617,Málaga,Andalucía
+ES618,Sevilla,Andalucía
+ES620,Murcia,Región de Murcia
+ES630,Ceuta,Ceuta
+ES640,Melilla,Melilla
+ES703,El Hierro,Canarias
+ES704,Fuerteventura,Canarias
+ES705,Gran Canaria,Canarias
+ES706,La Gomera,Canarias
+ES707,La Palma,Canarias
+ES708,Lanzarote,Canarias
+ES709,Tenerife,Canarias
