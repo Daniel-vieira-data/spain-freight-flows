@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_freight
+    description: Eurostat freight as received, both directions stacked. Includes the TOTAL row next to the groups it adds up.
+    columns:
+      - name: goods_code
+        data_tests: [not_null]
+      - name: flag
+        description: 'Eurostat observation flag. u = low reliability: too few lorries surveyed, so the value is withheld.'
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['u']}
+  - name: stg_population
+    description: Residents on 1 January, one row per province and year. Eurostat's series starts in 2014.

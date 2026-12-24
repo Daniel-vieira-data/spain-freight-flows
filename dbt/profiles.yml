@@ -1,0 +1,7 @@
+freightflows:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('FREIGHT_DB', '../data/freight.duckdb') }}"
+      threads: 4

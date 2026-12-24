@@ -1,0 +1,22 @@
+goods_code,goods_group
+GT01,Farm and fishing products
+GT02,"Coal, crude oil and natural gas"
+GT03,Ores and quarry products
+GT04,Food and drink
+GT05,Textiles and leather
+GT06,"Wood, paper and print"
+GT07,Refined petroleum
+GT08,Chemicals and plastics
+GT09,"Cement, glass and ceramics"
+GT10,Metals and metal products
+GT11,Machinery and electronics
+GT12,Vehicles and parts
+GT13,Furniture and other manufactures
+GT14,Waste and recycled materials
+GT15,Mail and parcels
+GT16,Empty containers and pallets
+GT17,Removals and non-market goods
+GT18,Grouped goods
+GT19,Unidentifiable goods
+GT20,Other goods
+UNK,Unknown

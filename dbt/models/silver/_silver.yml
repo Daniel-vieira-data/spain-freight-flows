@@ -1,0 +1,51 @@
+version: 2
+seeds:
+  - name: provinces
+    description: The 59 Spanish NUTS 3 areas. Mostly provinces; the Balearic and Canary Islands are split by island.
+    columns:
+      - name: province_code
+        data_tests: [unique, not_null]
+  - name: goods_groups
+    description: Short English names for the NST 2007 goods groups.
+    columns:
+      - name: goods_code
+        data_tests: [unique, not_null]
+models:
+  - name: freight_totals
+    description: One row per province, year and direction. All goods, as published.
+    data_tests:
+      - unique_grain:
+          arguments:
+            columns: [province_code, year, direction]
+    columns:
+      - name: province_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('provinces'), field: province_code}
+      - name: thousand_tonnes
+        description: Never null except for the gap listed in tests/assert_every_province_every_year.sql.
+        data_tests: [not_negative]
+  - name: freight_by_goods
+    description: >
+      One row per province, year, direction and goods group. When too few lorries were surveyed Eurostat withholds
+      the figure: the row stays, with a null value and is_withheld = true. It does not mean zero.
+    data_tests:
+      - unique_grain:
+          arguments:
+            columns: [province_code, year, direction, goods_code]
+    columns:
+      - name: goods_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('goods_groups'), field: goods_code}
+      - name: thousand_tonnes
+        data_tests: [not_negative]
+  - name: population
+    description: One row per province and year.
+    data_tests:
+      - unique_grain:
+          arguments:
+            columns: [province_code, year]
+    columns:
+      - name: population
+        data_tests: [not_null]

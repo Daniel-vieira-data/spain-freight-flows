@@ -1,0 +1,54 @@
+version: 2
+models:
+  - name: dim_province
+    description: One row per NUTS 3 area, with the region it belongs to.
+    columns:
+      - name: province_code
+        data_tests: [unique, not_null]
+  - name: dim_goods
+    description: One row per goods group. The TOTAL row is not a group and is not here.
+    columns:
+      - name: goods_code
+        data_tests: [unique, not_null]
+      - name: is_warehouse_goods
+        description: Our own classification of the goods that normally pass through a warehouse. See ADR 0004.
+        data_tests: [not_null]
+  - name: fct_freight
+    description: One row per province, year and goods group. Thousand tonnes; null means not published, not zero.
+    data_tests:
+      - unique_grain:
+          arguments:
+            columns: [province_code, year, goods_code]
+    columns:
+      - name: province_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_province'), field: province_code}
+      - name: goods_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_goods'), field: goods_code}
+  - name: fct_province_year
+    description: One row per province and year, all goods.
+    data_tests:
+      - unique_grain:
+          arguments:
+            columns: [province_code, year]
+    columns:
+      - name: net_loaded_kt
+        description: Loaded minus unloaded. Positive means more goods leave the province than arrive.
+      - name: warehouse_groups_missing
+        description: How many warehouse goods groups Eurostat withheld. Above 0, warehouse_loaded_kt is a minimum.
+      - name: unpublished_loaded_kt
+        description: Part of the total that no published goods group explains.
+      - name: population
+        description: Null before 2014, where Eurostat's series starts.
+  - name: agg_province_decade
+    description: One row per province. The latest three years against the same three years a decade earlier.
+    columns:
+      - name: province_code
+        data_tests: [unique, not_null]
+      - name: loaded_change
+        data_tests: [not_null]
+      - name: warehouse_figures_withheld
+        description: Warehouse goods figures withheld in the six years compared. Above 0, warehouse_change is less reliable.
