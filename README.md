@@ -8,8 +8,8 @@
 
 ## What the data says (2023–2025 against 2013–2015)
 
-- **Warehouse goods grew faster than freight as a whole:** 48% more tonnes loaded, against 38% for all goods. Warehouse goods here are food and drink, parcels and mixed loads.
-- **Growth is concentrated.** Valencia, Barcelona and Madrid added 34.6 million tonnes a year between them, 31% of the national increase.
+- **Warehouse goods grew faster than freight as a whole:** 49% more tonnes loaded, against 38% for all goods. Warehouse goods here are food and drink, machinery and electronics, parcels and mixed loads.
+- **Growth is concentrated.** Valencia, Barcelona and Madrid added 37.3 million tonnes of warehouse goods a year between them, 32% of the national increase.
 - **Parcels tripled in Toledo**, from 0.63 to 1.97 million tonnes a year. In Spain they grew 83%.
 - **Total weight is misleading.** Quarry products are the heaviest goods loaded in Toledo, and they say little about logistics. That is why the page separates warehouse goods.
 
