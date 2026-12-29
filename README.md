@@ -40,7 +40,7 @@ flowchart LR
 - **The gate itself is tested.** CI builds the project on synthetic data, then on data that does not balance, and checks that the second build fails.
 - **Sized to the problem.** Under 50,000 rows run in seconds on DuckDB, with no cluster and no cost. [ADR 0002](docs/adr/0002-duckdb-and-dbt.md)
 
-All decisions: [docs/adr](docs/adr/README.md).
+All decisions: [docs/adr](docs/adr/README.md). Real failures and their fixes: [docs/incidents.md](docs/incidents.md).
 
 ## Run it
 
@@ -66,6 +66,7 @@ sql/exploration/    queries used to understand the source
 scripts/            run_pipeline.py: the whole run, exit code 1 on failure
 tests/              unit tests and end-to-end tests on synthetic data
 docs/adr/           architecture decision records
+docs/incidents.md   real failures, their cause and fix
 .github/workflows/  CI on every push, weekly run that publishes the page
 ```
 
